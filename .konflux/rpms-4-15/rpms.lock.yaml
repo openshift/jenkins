@@ -102,34 +102,34 @@ arches:
     name: gdk-pixbuf2-modules
     evr: 2.36.12-8.el8_10
     sourcerpm: gdk-pixbuf2-2.36.12-8.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-2.43.7-1.el8_10.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-2.43.7-2.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 94860
-    checksum: sha256:360e8689c9a9f5c286b4428a3c46f7017eea21751a9499ae168462a41e1e17a0
+    size: 94096
+    checksum: sha256:9af83113238c5900c34b7aa990c4d40c787996260ba1b230711763e08b5b13bf
     name: git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.aarch64.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 11216788
-    checksum: sha256:d23f02a074c97383eda8f833f8a3f1916b4b1c55ba5149d0cbfd4ee69254d471
+    size: 11218992
+    checksum: sha256:9be128100a5d0ef1cce274a7bcf79efccb60620fc019aa49bd3cc4806af5f2d8
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-core-doc-2.43.7-1.el8_10.noarch.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-core-doc-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 3216756
-    checksum: sha256:09202aba03724180992d4cb6a3c617423ee25dc61f2c162990a25d7781977058
+    size: 3216208
+    checksum: sha256:af676da7d26f38f582ae7d0dac011b3e224f892b14073cb51e467a68b00c047e
     name: git-core-doc
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-lfs-3.4.1-13.el8_10.aarch64.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/git-lfs-3.4.1-14.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 4401944
-    checksum: sha256:b1fd9b0ac81e0a8a9c4e76e1b648db622888e6657a229319ad7268118f0a04a5
+    size: 4387292
+    checksum: sha256:b1839605f95d8d83a07da707d7d5fb46fa49d1919b29e5d9487b0b4a27e4cec7
     name: git-lfs
-    evr: 3.4.1-13.el8_10
-    sourcerpm: git-lfs-3.4.1-13.el8_10.src.rpm
+    evr: 3.4.1-14.el8_10
+    sourcerpm: git-lfs-3.4.1-14.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/g/graphite2-1.3.10-10.el8.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
     size: 115744
@@ -326,13 +326,13 @@ arches:
     name: libepoxy
     evr: 1.5.8-1.el8
     sourcerpm: libepoxy-1.5.8-1.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/l/libfontenc-1.1.3-8.el8.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/l/libfontenc-1.1.3-8.el8_10.1.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 37376
-    checksum: sha256:8222a5f9af57bcb2778b1717b233ca8c87c60615f3b9e56af43e0f41a32d5f19
+    size: 36288
+    checksum: sha256:6c8479f4e7820ec9125aa8906ed4a82fb36bd7bdc07f665608828f2564a3fd2a
     name: libfontenc
-    evr: 1.1.3-8.el8
-    sourcerpm: libfontenc-1.1.3-8.el8.src.rpm
+    evr: 1.1.3-8.el8_10.1
+    sourcerpm: libfontenc-1.1.3-8.el8_10.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/l/libjpeg-turbo-1.5.3-14.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
     size: 150144
@@ -473,13 +473,13 @@ arches:
     name: perl-Error
     evr: 1:0.17025-2.el8
     sourcerpm: perl-Error-0.17025-2.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/p/perl-Git-2.43.7-1.el8_10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/p/perl-Git-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 81136
-    checksum: sha256:cc2b622933dabf0579711ce3fdccfd5b485483b8b0f8ed4dc2df3d59842ba735
+    size: 80372
+    checksum: sha256:55e14e7b3dbef679f21035d3997769833803d64b027788b15deee3b4e0dcd2d2
     name: perl-Git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/Packages/p/perl-IO-Socket-IP-0.39-5.el8.noarch.rpm
     repoid: ubi-8-for-aarch64-appstream-rpms
     size: 47972
@@ -627,13 +627,13 @@ arches:
     name: dejavu-sans-mono-fonts
     evr: 2.35-7.el8
     sourcerpm: dejavu-fonts-2.35-7.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.4.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.5.noarch.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
-    size: 71968
-    checksum: sha256:e4eaa29550ea9dffae3fa28d36e3d89d37b586caeb7634138be9766a02d19178
+    size: 72112
+    checksum: sha256:29cbba808f33b1fa89e47c3c6260e1b2a9b5a3c8645cd9473515021474638df5
     name: emacs-filesystem
-    evr: 1:26.1-15.el8_10.4
-    sourcerpm: emacs-26.1-15.el8_10.4.src.rpm
+    evr: 1:26.1-15.el8_10.5
+    sourcerpm: emacs-26.1-15.el8_10.5.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/f/fontconfig-2.13.1-4.el8.aarch64.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
     size: 278936
@@ -823,27 +823,34 @@ arches:
     name: ncurses
     evr: 6.1-10.20180224.el8
     sourcerpm: ncurses-6.1-10.20180224.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssh-8.0p1-34.el8_10.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
-    size: 505784
-    checksum: sha256:ffa8d071d9ac24d518c9ee13bce69c63895da8e04315e6ed709e467561d313ee
+    size: 506284
+    checksum: sha256:f936003619c10eee64e30e85459f23edf870cbe5c2a8efed61c22be711f32696
     name: openssh
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssh-clients-8.0p1-34.el8_10.aarch64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
-    size: 647668
-    checksum: sha256:863d7a90ec6c20f4498eb08d96d23cec9ac89aa9867bce9e0efebb1f39605b59
+    size: 648172
+    checksum: sha256:7c28b3c7696099e68e73c9160b60b704de11bdb8134ad96b06e19f3e863de1cd
     name: openssh-clients
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssl-1.1.1k-18.el8_6.aarch64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssl-1.1.1k-19.el8_10.aarch64.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
-    size: 708620
-    checksum: sha256:119481d90f8670c0afcb7309c60031ed3cff579577b25fd5df30ce83a407f945
+    size: 708524
+    checksum: sha256:481699ac5d421da12f093b7331ad903f5c3f0c9e8b65bbd62b5510a8c5c42c6c
     name: openssl
-    evr: 1:1.1.1k-18.el8_6
-    sourcerpm: openssl-1.1.1k-18.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/o/openssl-libs-1.1.1k-19.el8_10.aarch64.rpm
+    repoid: ubi-8-for-aarch64-baseos-rpms
+    size: 1414440
+    checksum: sha256:dd6337c6d15d792b190198aa39c1a595b960f3cafae56ecaee42c9aa8ec40ba8
+    name: openssl-libs
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/baseos/os/Packages/p/perl-Carp-1.42-396.el8.noarch.rpm
     repoid: ubi-8-for-aarch64-baseos-rpms
     size: 30928
@@ -1133,14 +1140,14 @@ arches:
     sourcerpm: javapackages-tools-5.3.0-2.module+el8.10.0+23274+27840b45.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/repodata/90ce4eb18094722630949f74e26faf633202807f514e1ef8f6e2adfa5c48c9e2-modules.yaml.gz
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/appstream/os/repodata/8082a9f5280ab312a27d47dfe0188e29ed0ae4c0aac2b1325f367fc8648b1650-modules.yaml.gz
     repoid: ubi-8-for-aarch64-appstream-rpms
-    size: 56086
-    checksum: sha256:90ce4eb18094722630949f74e26faf633202807f514e1ef8f6e2adfa5c48c9e2
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/codeready-builder/os/repodata/99883a307308454d9e0d374f4c36c1257573aa7b02c1fa80183d7686cf6f8f5f-modules.yaml.gz
+    size: 56968
+    checksum: sha256:8082a9f5280ab312a27d47dfe0188e29ed0ae4c0aac2b1325f367fc8648b1650
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/aarch64/codeready-builder/os/repodata/5eca33632c3f6d6c478e22be563a4e0c24e384b820cbf97c7c35f6eeb9f28321-modules.yaml.gz
     repoid: codeready-builder-for-ubi-8-aarch64-rpms
     size: 12283
-    checksum: sha256:99883a307308454d9e0d374f4c36c1257573aa7b02c1fa80183d7686cf6f8f5f
+    checksum: sha256:5eca33632c3f6d6c478e22be563a4e0c24e384b820cbf97c7c35f6eeb9f28321
 - arch: ppc64le
   packages:
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/a/abattis-cantarell-fonts-0.0.25-6.el8.noarch.rpm
@@ -1241,34 +1248,34 @@ arches:
     name: gdk-pixbuf2-modules
     evr: 2.36.12-8.el8_10
     sourcerpm: gdk-pixbuf2-2.36.12-8.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-2.43.7-1.el8_10.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-2.43.7-2.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 94860
-    checksum: sha256:82c5a684aa3de13e7bba7e0c544351036599d864a55326a3832e209f3d13b935
+    size: 94104
+    checksum: sha256:9d38e4696a2cad4d14dc84c386ddcfb62bc5d146df70fa57041c62ec6f771963
     name: git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.ppc64le.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 13149784
-    checksum: sha256:2b64e0733bb2e2098121db7b1d6f2f86f8053261f4e0cd40e977f64a0c49fb91
+    size: 13150828
+    checksum: sha256:bfc4664221170d7b3e29c70828d77e8ca0c9c6bf96d42e21faec59198c135acc
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-core-doc-2.43.7-1.el8_10.noarch.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-core-doc-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 3216756
-    checksum: sha256:09202aba03724180992d4cb6a3c617423ee25dc61f2c162990a25d7781977058
+    size: 3216208
+    checksum: sha256:af676da7d26f38f582ae7d0dac011b3e224f892b14073cb51e467a68b00c047e
     name: git-core-doc
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-lfs-3.4.1-13.el8_10.ppc64le.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/git-lfs-3.4.1-14.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 4473692
-    checksum: sha256:e0a7fc72dc85aed77408d10d0cc2a15dc2a7e869380ed2aba876a0cf064e0e79
+    size: 4458704
+    checksum: sha256:ce97319daec24be0deef80e2c10d3917a71e6d0e0de1fbda6411324eb0d69df1
     name: git-lfs
-    evr: 3.4.1-13.el8_10
-    sourcerpm: git-lfs-3.4.1-13.el8_10.src.rpm
+    evr: 3.4.1-14.el8_10
+    sourcerpm: git-lfs-3.4.1-14.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/g/graphite2-1.3.10-10.el8.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
     size: 131868
@@ -1465,13 +1472,13 @@ arches:
     name: libepoxy
     evr: 1.5.8-1.el8
     sourcerpm: libepoxy-1.5.8-1.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/l/libfontenc-1.1.3-8.el8.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/l/libfontenc-1.1.3-8.el8_10.1.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 38152
-    checksum: sha256:4e3f5c8387b39ed04032310721d57d6c6a11ecb63bb1233f4110f6a257f963fa
+    size: 37040
+    checksum: sha256:5fed5f643dacdcce16b74f9befdab91f9db6a448208373fbcecfc8bf5806570e
     name: libfontenc
-    evr: 1.1.3-8.el8
-    sourcerpm: libfontenc-1.1.3-8.el8.src.rpm
+    evr: 1.1.3-8.el8_10.1
+    sourcerpm: libfontenc-1.1.3-8.el8_10.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/l/libjpeg-turbo-1.5.3-14.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
     size: 175396
@@ -1612,13 +1619,13 @@ arches:
     name: perl-Error
     evr: 1:0.17025-2.el8
     sourcerpm: perl-Error-0.17025-2.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/p/perl-Git-2.43.7-1.el8_10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/p/perl-Git-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 81136
-    checksum: sha256:cc2b622933dabf0579711ce3fdccfd5b485483b8b0f8ed4dc2df3d59842ba735
+    size: 80372
+    checksum: sha256:55e14e7b3dbef679f21035d3997769833803d64b027788b15deee3b4e0dcd2d2
     name: perl-Git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/Packages/p/perl-IO-Socket-IP-0.39-5.el8.noarch.rpm
     repoid: ubi-8-for-ppc64le-appstream-rpms
     size: 47972
@@ -1766,13 +1773,13 @@ arches:
     name: dejavu-sans-mono-fonts
     evr: 2.35-7.el8
     sourcerpm: dejavu-fonts-2.35-7.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.4.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.5.noarch.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
-    size: 71968
-    checksum: sha256:e4eaa29550ea9dffae3fa28d36e3d89d37b586caeb7634138be9766a02d19178
+    size: 72112
+    checksum: sha256:29cbba808f33b1fa89e47c3c6260e1b2a9b5a3c8645cd9473515021474638df5
     name: emacs-filesystem
-    evr: 1:26.1-15.el8_10.4
-    sourcerpm: emacs-26.1-15.el8_10.4.src.rpm
+    evr: 1:26.1-15.el8_10.5
+    sourcerpm: emacs-26.1-15.el8_10.5.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/f/fontconfig-2.13.1-4.el8.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
     size: 301800
@@ -1962,27 +1969,34 @@ arches:
     name: ncurses
     evr: 6.1-10.20180224.el8
     sourcerpm: ncurses-6.1-10.20180224.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssh-8.0p1-34.el8_10.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
-    size: 539440
-    checksum: sha256:be0cfc679985aecb0f98a0cb79c4cd83059bd0fba118d7a743956107745a3d7d
+    size: 540484
+    checksum: sha256:41835e7a3a8d41877657d79affdce0e21774699f740cb73ad8802f97afbd5231
     name: openssh
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssh-clients-8.0p1-34.el8_10.ppc64le.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
-    size: 709676
-    checksum: sha256:5081c0b13948ca3644a5cc8b23921dda12dd7038ef8bc446ecfba2f12293c4b7
+    size: 710768
+    checksum: sha256:a93f1d15c64922264a504ffc7f0f0bb80f6d2fd3046d7d44d24cf56d23b637c3
     name: openssh-clients
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssl-1.1.1k-18.el8_6.ppc64le.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssl-1.1.1k-19.el8_10.ppc64le.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
-    size: 731792
-    checksum: sha256:c429b0a121c08f1bb2ca779e8592c3097ca07074ab7d6206ea8e8af914c330e6
+    size: 731840
+    checksum: sha256:d5b70379a280f0812545d14b51c0a86fb29030a5b50bb158ad12394fcba92736
     name: openssl
-    evr: 1:1.1.1k-18.el8_6
-    sourcerpm: openssl-1.1.1k-18.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/o/openssl-libs-1.1.1k-19.el8_10.ppc64le.rpm
+    repoid: ubi-8-for-ppc64le-baseos-rpms
+    size: 1580752
+    checksum: sha256:9807d4c2e98efcd2a2df550a6ecbd54f1e5252505db51144b11f9399de3d1fb5
+    name: openssl-libs
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/baseos/os/Packages/p/perl-Carp-1.42-396.el8.noarch.rpm
     repoid: ubi-8-for-ppc64le-baseos-rpms
     size: 30928
@@ -2272,14 +2286,14 @@ arches:
     sourcerpm: javapackages-tools-5.3.0-2.module+el8.10.0+23274+27840b45.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/repodata/12c2e2d23cc6c764a57d18726c00dcd2532a0088c9828f4079f9b97bf2a8f913-modules.yaml.gz
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/appstream/os/repodata/36cb470c0c79fa47024fd261680c889424c47aca775c0ead2bf7271bbc03ff97-modules.yaml.gz
     repoid: ubi-8-for-ppc64le-appstream-rpms
-    size: 58799
-    checksum: sha256:12c2e2d23cc6c764a57d18726c00dcd2532a0088c9828f4079f9b97bf2a8f913
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/codeready-builder/os/repodata/0b4fffffaf215e34fadc21b633bee183877b3b03b11ed9fc087e77708bbde323-modules.yaml.gz
+    size: 58036
+    checksum: sha256:36cb470c0c79fa47024fd261680c889424c47aca775c0ead2bf7271bbc03ff97
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/ppc64le/codeready-builder/os/repodata/b25bcfc730a5cfd3b410b117efa619e9ae18d800615970eb035e49671d3c357a-modules.yaml.gz
     repoid: codeready-builder-for-ubi-8-ppc64le-rpms
     size: 12283
-    checksum: sha256:0b4fffffaf215e34fadc21b633bee183877b3b03b11ed9fc087e77708bbde323
+    checksum: sha256:b25bcfc730a5cfd3b410b117efa619e9ae18d800615970eb035e49671d3c357a
 - arch: s390x
   packages:
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/a/abattis-cantarell-fonts-0.0.25-6.el8.noarch.rpm
@@ -2380,34 +2394,34 @@ arches:
     name: gdk-pixbuf2-modules
     evr: 2.36.12-8.el8_10
     sourcerpm: gdk-pixbuf2-2.36.12-8.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-2.43.7-1.el8_10.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-2.43.7-2.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 94880
-    checksum: sha256:11cb5de7f2c20cf19598ed25573c5c770e1f2111b6fb8ce2aec43069071e3fb8
+    size: 94104
+    checksum: sha256:a86726eafa2dfc6700af0e9455ad66cd9945553eb68724c0d070fee61e489d81
     name: git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.s390x.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 11034972
-    checksum: sha256:713ab39f22985d648d355541b3331ef10d0536910071561fae19f4950c95ba84
+    size: 11034980
+    checksum: sha256:0085e4669976e9180e35157275d1160dec441e9cc3be92516c4da4b2ae98b855
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-core-doc-2.43.7-1.el8_10.noarch.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-core-doc-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 3216756
-    checksum: sha256:09202aba03724180992d4cb6a3c617423ee25dc61f2c162990a25d7781977058
+    size: 3216208
+    checksum: sha256:af676da7d26f38f582ae7d0dac011b3e224f892b14073cb51e467a68b00c047e
     name: git-core-doc
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-lfs-3.4.1-13.el8_10.s390x.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/git-lfs-3.4.1-14.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 4746580
-    checksum: sha256:aaf750bef9f4d3585b7abbf8e5d1be451bac3476c4f70d74de29d9214800f6f8
+    size: 4731432
+    checksum: sha256:ca86fc735641a1c4a5cd0890ecaeed485af95b4808065c98927795ddff4f0480
     name: git-lfs
-    evr: 3.4.1-13.el8_10
-    sourcerpm: git-lfs-3.4.1-13.el8_10.src.rpm
+    evr: 3.4.1-14.el8_10
+    sourcerpm: git-lfs-3.4.1-14.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/g/graphite2-1.3.10-10.el8.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
     size: 115052
@@ -2604,13 +2618,13 @@ arches:
     name: libepoxy
     evr: 1.5.8-1.el8
     sourcerpm: libepoxy-1.5.8-1.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/l/libfontenc-1.1.3-8.el8.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/l/libfontenc-1.1.3-8.el8_10.1.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 37628
-    checksum: sha256:fe7258104a4cbafaa3ae30f6826dea4fdcfaab74a91f84f216ba1d0326a10390
+    size: 36512
+    checksum: sha256:60e8b3f2dc341931903abb5a09243dc4a7140f77999b8a2a1d35d7466af6ecd2
     name: libfontenc
-    evr: 1.1.3-8.el8
-    sourcerpm: libfontenc-1.1.3-8.el8.src.rpm
+    evr: 1.1.3-8.el8_10.1
+    sourcerpm: libfontenc-1.1.3-8.el8_10.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/l/libjpeg-turbo-1.5.3-14.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
     size: 152792
@@ -2751,13 +2765,13 @@ arches:
     name: perl-Error
     evr: 1:0.17025-2.el8
     sourcerpm: perl-Error-0.17025-2.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/p/perl-Git-2.43.7-1.el8_10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/p/perl-Git-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 81136
-    checksum: sha256:cc2b622933dabf0579711ce3fdccfd5b485483b8b0f8ed4dc2df3d59842ba735
+    size: 80372
+    checksum: sha256:55e14e7b3dbef679f21035d3997769833803d64b027788b15deee3b4e0dcd2d2
     name: perl-Git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/Packages/p/perl-IO-Socket-IP-0.39-5.el8.noarch.rpm
     repoid: ubi-8-for-s390x-appstream-rpms
     size: 47972
@@ -2905,13 +2919,13 @@ arches:
     name: dejavu-sans-mono-fonts
     evr: 2.35-7.el8
     sourcerpm: dejavu-fonts-2.35-7.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.4.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.5.noarch.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
-    size: 71968
-    checksum: sha256:e4eaa29550ea9dffae3fa28d36e3d89d37b586caeb7634138be9766a02d19178
+    size: 72112
+    checksum: sha256:29cbba808f33b1fa89e47c3c6260e1b2a9b5a3c8645cd9473515021474638df5
     name: emacs-filesystem
-    evr: 1:26.1-15.el8_10.4
-    sourcerpm: emacs-26.1-15.el8_10.4.src.rpm
+    evr: 1:26.1-15.el8_10.5
+    sourcerpm: emacs-26.1-15.el8_10.5.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/f/fontconfig-2.13.1-4.el8.s390x.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
     size: 275964
@@ -3101,27 +3115,34 @@ arches:
     name: ncurses
     evr: 6.1-10.20180224.el8
     sourcerpm: ncurses-6.1-10.20180224.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssh-8.0p1-34.el8_10.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
-    size: 528096
-    checksum: sha256:6d6a0814448ecf6efd6149bb9bf78492851ef12f4a6773efdb26df9c54f5c9d1
+    size: 529096
+    checksum: sha256:a02842daf522966e627e14a4b5f7de940324d23e03d534ca9f05d40feddfa36e
     name: openssh
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssh-clients-8.0p1-34.el8_10.s390x.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
-    size: 713152
-    checksum: sha256:7bab6cc9068b1547a30f9f4278ca6e232fa60dddf6d82a7675a55fa97866fad1
+    size: 713880
+    checksum: sha256:45ec05ad49e4cce6a47be9ca9666bddd236536fe933260329cb80d7a2d247754
     name: openssh-clients
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssl-1.1.1k-18.el8_6.s390x.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssl-1.1.1k-19.el8_10.s390x.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
-    size: 714824
-    checksum: sha256:2d01845fa8508cd094433f54141c1c62dd0ff14c2091b7fb29b4bb2042904234
+    size: 714924
+    checksum: sha256:bd2be51b0279a91a58df53f4662b18e85a2920c2f74032a460a63f479b38531d
     name: openssl
-    evr: 1:1.1.1k-18.el8_6
-    sourcerpm: openssl-1.1.1k-18.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/o/openssl-libs-1.1.1k-19.el8_10.s390x.rpm
+    repoid: ubi-8-for-s390x-baseos-rpms
+    size: 1214868
+    checksum: sha256:25a2cd2ba8c46f957316eba94b4dba9b9f79ea56a180dccd709a4cfe1d087b32
+    name: openssl-libs
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/baseos/os/Packages/p/perl-Carp-1.42-396.el8.noarch.rpm
     repoid: ubi-8-for-s390x-baseos-rpms
     size: 30928
@@ -3411,14 +3432,14 @@ arches:
     sourcerpm: javapackages-tools-5.3.0-2.module+el8.10.0+23274+27840b45.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/repodata/9ae3ac7f5386efe9bd15dedeeab08cf579a1242b502e9a9cb8df1c6352e101d9-modules.yaml.gz
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/appstream/os/repodata/9530097eea09bad36d1715c1ea74f73fceb1ade2d534d40cac45137fd5de1d01-modules.yaml.gz
     repoid: ubi-8-for-s390x-appstream-rpms
-    size: 57748
-    checksum: sha256:9ae3ac7f5386efe9bd15dedeeab08cf579a1242b502e9a9cb8df1c6352e101d9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/codeready-builder/os/repodata/c6bb32c9f8cef761f152fdfb9af3cc020894cc15f73c934795d369a0528b2923-modules.yaml.gz
+    size: 58140
+    checksum: sha256:9530097eea09bad36d1715c1ea74f73fceb1ade2d534d40cac45137fd5de1d01
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/s390x/codeready-builder/os/repodata/fc24942d819e762baa6aaddb82263e6747cade76a7cf50448da71600a2f44e30-modules.yaml.gz
     repoid: codeready-builder-for-ubi-8-s390x-rpms
     size: 12283
-    checksum: sha256:c6bb32c9f8cef761f152fdfb9af3cc020894cc15f73c934795d369a0528b2923
+    checksum: sha256:fc24942d819e762baa6aaddb82263e6747cade76a7cf50448da71600a2f44e30
 - arch: x86_64
   packages:
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/a/abattis-cantarell-fonts-0.0.25-6.el8.noarch.rpm
@@ -3519,34 +3540,34 @@ arches:
     name: gdk-pixbuf2-modules
     evr: 2.36.12-8.el8_10
     sourcerpm: gdk-pixbuf2-2.36.12-8.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-2.43.7-1.el8_10.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-2.43.7-2.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 94884
-    checksum: sha256:c9c97b1e34949a29e3ef951f9f91d583cc6e5859cd3028995ac3095b2f5051db
+    size: 94120
+    checksum: sha256:16cf515cf42205d1bb648858dd6de27405afb484572a04706f50c23512eba82b
     name: git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.x86_64.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 11631124
-    checksum: sha256:51124ac7ed4c97b5a62a34a3b5e6139a3012d8fd516d3d56bc83490b19aa6bc9
+    size: 11631680
+    checksum: sha256:10ec3ed650aabdfe396348243092f8c3ce63e7f09c712380a2ffa0ebe3f6543c
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-core-doc-2.43.7-1.el8_10.noarch.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-core-doc-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 3216756
-    checksum: sha256:09202aba03724180992d4cb6a3c617423ee25dc61f2c162990a25d7781977058
+    size: 3216208
+    checksum: sha256:af676da7d26f38f582ae7d0dac011b3e224f892b14073cb51e467a68b00c047e
     name: git-core-doc
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-lfs-3.4.1-13.el8_10.x86_64.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/git-lfs-3.4.1-14.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 5062788
-    checksum: sha256:f15e69096c4eba4a3f1bcf3d0e88ac3e404e3b241c2f491fe9a24c5c91864b19
+    size: 5047744
+    checksum: sha256:706b13805b2c9332a6e8d265987087d78736c37e21cb8ee93fc656d82a3e2c0c
     name: git-lfs
-    evr: 3.4.1-13.el8_10
-    sourcerpm: git-lfs-3.4.1-13.el8_10.src.rpm
+    evr: 3.4.1-14.el8_10
+    sourcerpm: git-lfs-3.4.1-14.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/g/graphite2-1.3.10-10.el8.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
     size: 124536
@@ -3743,13 +3764,13 @@ arches:
     name: libepoxy
     evr: 1.5.8-1.el8
     sourcerpm: libepoxy-1.5.8-1.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/l/libfontenc-1.1.3-8.el8.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/l/libfontenc-1.1.3-8.el8_10.1.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 37636
-    checksum: sha256:5b2545c178e52a79fd09414db8788d4c9f96b48f6e4d568c762e70b56b4858e8
+    size: 36504
+    checksum: sha256:f07983d1d8f02030ec4136912cebd9d76168968584f767fd1e0ad324e046d0fc
     name: libfontenc
-    evr: 1.1.3-8.el8
-    sourcerpm: libfontenc-1.1.3-8.el8.src.rpm
+    evr: 1.1.3-8.el8_10.1
+    sourcerpm: libfontenc-1.1.3-8.el8_10.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/l/libjpeg-turbo-1.5.3-14.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
     size: 161200
@@ -3890,13 +3911,13 @@ arches:
     name: perl-Error
     evr: 1:0.17025-2.el8
     sourcerpm: perl-Error-0.17025-2.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/p/perl-Git-2.43.7-1.el8_10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/p/perl-Git-2.43.7-2.el8_10.noarch.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 81136
-    checksum: sha256:cc2b622933dabf0579711ce3fdccfd5b485483b8b0f8ed4dc2df3d59842ba735
+    size: 80372
+    checksum: sha256:55e14e7b3dbef679f21035d3997769833803d64b027788b15deee3b4e0dcd2d2
     name: perl-Git
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/Packages/p/perl-IO-Socket-IP-0.39-5.el8.noarch.rpm
     repoid: ubi-8-for-x86_64-appstream-rpms
     size: 47972
@@ -4044,13 +4065,13 @@ arches:
     name: dejavu-sans-mono-fonts
     evr: 2.35-7.el8
     sourcerpm: dejavu-fonts-2.35-7.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.4.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/e/emacs-filesystem-26.1-15.el8_10.5.noarch.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
-    size: 71968
-    checksum: sha256:e4eaa29550ea9dffae3fa28d36e3d89d37b586caeb7634138be9766a02d19178
+    size: 72112
+    checksum: sha256:29cbba808f33b1fa89e47c3c6260e1b2a9b5a3c8645cd9473515021474638df5
     name: emacs-filesystem
-    evr: 1:26.1-15.el8_10.4
-    sourcerpm: emacs-26.1-15.el8_10.4.src.rpm
+    evr: 1:26.1-15.el8_10.5
+    sourcerpm: emacs-26.1-15.el8_10.5.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/f/fontconfig-2.13.1-4.el8.x86_64.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
     size: 280836
@@ -4240,27 +4261,34 @@ arches:
     name: ncurses
     evr: 6.1-10.20180224.el8
     sourcerpm: ncurses-6.1-10.20180224.el8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssh-8.0p1-34.el8_10.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
-    size: 515628
-    checksum: sha256:2b631579a8842d225496ee932514619a3a07b0b940795cb82b05810b08e86bf3
+    size: 542592
+    checksum: sha256:0184824db87fa431c2a63b74533e41cc8961b145058699a61b8590c1c24a892b
     name: openssh
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssh-clients-8.0p1-34.el8_10.x86_64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
-    size: 718140
-    checksum: sha256:c3bfc5de9d9a3716d58cf06ea035a8bad8097ca1e79f0a97973dcd36659938bd
+    size: 692120
+    checksum: sha256:24a95dc26661c43af35be8878995125c350a00c981a3c03e9710bcdaeb8e349b
     name: openssh-clients
-    evr: 8.0p1-34.el8_10
-    sourcerpm: openssh-8.0p1-34.el8_10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssl-1.1.1k-18.el8_6.x86_64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssl-1.1.1k-19.el8_10.x86_64.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
-    size: 728096
-    checksum: sha256:076e01a683a03aeff268e659d8532b7be6aa3609c9569ae6dedb8c908980ae0c
+    size: 728052
+    checksum: sha256:500e819c68c7cdf4018914fe572e25381af8a1474513c97dcef32aaedb4ceaa7
     name: openssl
-    evr: 1:1.1.1k-18.el8_6
-    sourcerpm: openssl-1.1.1k-18.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/o/openssl-libs-1.1.1k-19.el8_10.x86_64.rpm
+    repoid: ubi-8-for-x86_64-baseos-rpms
+    size: 1543624
+    checksum: sha256:bf49adc91cca4d950c442c67e857d46f74f91216f8b9488cc7b0af5533fb6bda
+    name: openssl-libs
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/baseos/os/Packages/p/perl-Carp-1.42-396.el8.noarch.rpm
     repoid: ubi-8-for-x86_64-baseos-rpms
     size: 30928
@@ -4550,11 +4578,11 @@ arches:
     sourcerpm: javapackages-tools-5.3.0-2.module+el8.10.0+23274+27840b45.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/repodata/ab7fc60487daa6ee02df1588500c629d54c3300170d62716fcab488a643283b6-modules.yaml.gz
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/appstream/os/repodata/b1b7ac4b7e2aafd6bf420d5a8ed7b45160dc66bec934d7f22f49b5d3bdc04892-modules.yaml.gz
     repoid: ubi-8-for-x86_64-appstream-rpms
-    size: 59282
-    checksum: sha256:ab7fc60487daa6ee02df1588500c629d54c3300170d62716fcab488a643283b6
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/codeready-builder/os/repodata/2923d09a7712768ffacd04c587e8618b16d881e3818f8a3e467c0d6e157ef08d-modules.yaml.gz
+    size: 60648
+    checksum: sha256:b1b7ac4b7e2aafd6bf420d5a8ed7b45160dc66bec934d7f22f49b5d3bdc04892
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi8/8/x86_64/codeready-builder/os/repodata/2ef5eda409bb5b7b43afd0de80f4bd70e876997840a0266109e4c1d8da8f5d2c-modules.yaml.gz
     repoid: codeready-builder-for-ubi-8-x86_64-rpms
     size: 12280
-    checksum: sha256:2923d09a7712768ffacd04c587e8618b16d881e3818f8a3e467c0d6e157ef08d
+    checksum: sha256:2ef5eda409bb5b7b43afd0de80f4bd70e876997840a0266109e4c1d8da8f5d2c
